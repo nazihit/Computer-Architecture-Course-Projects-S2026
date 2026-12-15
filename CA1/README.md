@@ -4,6 +4,8 @@
 
 The [processor](rtl/riscv_cpu.v) connects a combinational [controller](rtl/controller.v) to a datapath with separate instruction and data memories. One instruction passes through fetch, decode, execution and write-back in a single cycle. The sort exercises loads, signed comparisons, branches and stores.
 
+[Assignment](Assignment.pdf) · [Results](results/)
+
 **Skills practiced**  
 Datapath design · Combinational control · Signed comparisons · Verilog simulation
 

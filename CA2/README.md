@@ -4,6 +4,8 @@
 
 The [datapath](rtl/Datapath.sv) routes instruction fetches and data accesses through the same memory. Intermediate registers preserve values as the [controller](rtl/mainController.sv) moves between fetch, decode, execution and write-back.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf) · [Results](results/)
+
 **Skills practiced**  
 Finite-state control · Hardware reuse · Intermediate registers · SystemVerilog
 

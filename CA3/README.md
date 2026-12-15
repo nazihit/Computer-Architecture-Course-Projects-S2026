@@ -4,6 +4,8 @@
 
 Pipeline registers separate fetch, decode, execute, memory and write-back. The [hazard unit](rtl/HazardUnit.v) forwards operands from later stages, stalls fetch and decode on load-use dependencies, and flushes younger instructions after a control-flow redirect.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf) · [Results](results/)
+
 **Skills practiced**  
 Pipelining · Hazard detection · Operand forwarding · Branch handling
 
