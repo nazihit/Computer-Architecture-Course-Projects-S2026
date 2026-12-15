@@ -8,9 +8,9 @@ Four written assignments cover arithmetic, processor design and performance. Thr
 
 | Assignment | Focus | Materials |
 | --- | --- | --- |
-| [CA1 · Single-cycle RISC-V core](CA1/) | Execute each instruction in one cycle with separate instruction and data memories. | [Assignment](CA1/Assignment.pdf) · [Waveforms and output](CA1/results/) |
-| [CA2 · Multicycle RISC-V core](CA2/) | Schedule instruction fetch and data access through one memory and reuse the ALU across states. | [Assignment](CA2/Assignment.pdf) · [Report](CA2/Report.pdf) |
-| [CA3 · Five-stage RISC-V pipeline](CA3/) | Handle data dependencies with forwarding and stalls, then flush instructions on a redirect. | [Assignment](CA3/Assignment.pdf) · [Report](CA3/Report.pdf) |
+| [CA1 · Single-cycle RISC-V core](CA1/) | Execute each instruction in one cycle with separate instruction and data memories. | [Source](CA1/Source/) · [Assignment](CA1/Description/CA1-Assignment.pdf) · [Waveforms and output](CA1/Report/Results/) |
+| [CA2 · Multicycle RISC-V core](CA2/) | Schedule instruction fetch and data access through one memory and reuse the ALU across states. | [Source](CA2/Source/) · [Assignment](CA2/Description/CA2-Assignment.pdf) · [Report](CA2/Report/CA2-Report.pdf) |
+| [CA3 · Five-stage RISC-V pipeline](CA3/) | Handle data dependencies with forwarding and stalls, then flush instructions on a redirect. | [Source](CA3/Source/) · [Assignment](CA3/Description/CA3-Assignment.pdf) · [Report](CA3/Report/CA3-Report.pdf) |
 
 ## Written assignments
 
@@ -23,8 +23,8 @@ Four written assignments cover arithmetic, processor design and performance. Thr
 
 ## Where to start
 
-Follow a load and its dependent comparison through the [single-cycle datapath](CA1/rtl/datapath.v), [multicycle controller](CA2/rtl/mainController.sv) and [pipeline hazard unit](CA3/rtl/HazardUnit.v).
+Follow a load and its dependent comparison through the [single-cycle datapath](CA1/Source/rtl/datapath.v), [multicycle controller](CA2/Source/rtl/mainController.sv) and [pipeline hazard unit](CA3/Source/rtl/HazardUnit.v).
 
 ## Running the examples
 
-Icarus Verilog may warn about short initialization files because the examples populate only part of each memory. All three simulations produced `-20 -12 -5 -1 0 7 18 33 50 85`. For a software reference, compile `program/sort.c` in any project. The testbenches run for fixed intervals, so their stop times are unsuitable for comparing instruction throughput.
+Icarus Verilog may warn about short initialization files because the examples populate only part of each memory. All three simulations produced `-20 -12 -5 -1 0 7 18 33 50 85`. For a software reference, compile `Source/program/sort.c` in any project. The testbenches run for fixed intervals, so their stop times are unsuitable for comparing instruction throughput.
